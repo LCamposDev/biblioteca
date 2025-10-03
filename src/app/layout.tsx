@@ -32,18 +32,18 @@ export default function RootLayout({ children }: RootLayoutProps) {
             <nav>
               <ul>
                 <li>
-                  <Link href="/" legacyBehavior>
-                    <a>Home</a>
+                  <Link href="/">
+                    Home
                   </Link>
                 </li>
                 <li>
-                  <Link href="/autores" legacyBehavior>
-                    <a>Autores</a>
+                  <Link href="/autores">
+                    Autores
                   </Link>
                 </li>
                 <li>
-                  <Link href="/livros" legacyBehavior>
-                    <a>Livros</a>
+                  <Link href="/livros">
+                    Livros
                   </Link>
                 </li>
               </ul>
@@ -61,9 +61,9 @@ export default function RootLayout({ children }: RootLayoutProps) {
           <div className="footer-container">
             <div>© {new Date().getFullYear()} — Sistema de Biblioteca feito por Luís Eduardo de Campos e Rodrigo Avelar Santos</div>
             <div className="footer-links">
-              <Link href="/autores" legacyBehavior><a>Autores</a></Link>
+              <Link href="/autores" >Autores</Link>
               <span>•</span>
-              <Link href="/livros" legacyBehavior><a>Livros</a></Link>
+              <Link href="/livros">Livros</Link>
             </div>
           </div>
         </footer>
